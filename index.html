@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For Khusi Ji ❤️</title>
+
+<style>
+body {
+  background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+  color: white;
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+  padding: 40px;
+}
+
+.box {
+  background: rgba(255,255,255,0.05);
+  padding: 30px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 30px rgba(255, 77, 109, 0.2);
+}
+
+h1 { color: #ff4d6d; }
+
+.highlight {
+  color: #ff4d6d;
+  font-weight: bold;
+}
+
+button {
+  padding: 12px 25px;
+  border: none;
+  background: #ff4d6d;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-top: 15px;
+  font-size: 16px;
+}
+
+#msg {
+  display: none;
+  margin-top: 25px;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+#finalMsg {
+  display: none;
+  margin-top: 25px;
+  color: #00ffcc;
+  font-size: 18px;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- 🎶 YOUR SONG ADDED -->
+<iframe width="0" height="0"
+src="https://www.youtube.com/embed/GX9x62kFsVU?autoplay=1&loop=1&playlist=GX9x62kFsVU"
+frameborder="0" allow="autoplay"></iframe>
+
+<div class="box">
+
+<h1>Hey <span class="highlight">Khusi Ji</span> ❤️</h1>
+<p>Ek choti si request hai… please isse pura dekh lijiye</p>
+
+<button onclick="startTyping()">Click kariye 🙂</button>
+
+<div id="msg"></div>
+
+<button id="forgiveBtn" style="display:none;" onclick="forgive()">I Forgive You ❤️</button>
+
+<div id="finalMsg">Thank you Khusi Ji… aapne dil se samjha ❤️🙂</div>
+
+</div>
+
+<script>
+
+const text = `Khusi Ji,
+
+Mujhe pata hai aaj jo hua usme misunderstanding ho gayi...
+
+Aur shayad uski wajah se aap hurt hui hain… uske liye I’m really sorry.
+
+Mera intention kabhi bhi aapko hurt karna nahi tha.  
+Sach kahu to aap mere liye important hain… isliye jab se baat nhi Hui tabse koi bhi kaam me aaj man nahi lag raha.
+
+Main perfect nahi hu… par meri feelings fake nahi hain.
+
+
+Bas itna zaroor kehna tha…  
+Main yahi hu 🙂 Aur Ha Miss You ❤️
+
+– Shailesh`;
+
+let i = 0;
+
+function startTyping() {
+  document.getElementById("msg").style.display = "block";
+  typing();
+}
+
+function typing() {
+  if (i < text.length) {
+    document.getElementById("msg").innerHTML += text.charAt(i);
+    i++;
+    setTimeout(typing, 30);
+  } else {
+    document.getElementById("forgiveBtn").style.display = "inline-block";
+  }
+}
+
+function forgive() {
+  document.getElementById("finalMsg").style.display = "block";
+}
+
+</script>
+
+</body>
+  </html>
